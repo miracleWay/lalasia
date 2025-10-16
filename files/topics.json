@@ -1,0 +1,38 @@
+[
+    {
+        "href": "article-detail.html",
+        "srcImage": "terrace.jpg",
+        "altImage": "Image of home terrace",
+        "category": "Tips and Trick",
+        "title": "Design: Aesthetics of Modern Home Interiors",
+        "text": "Home terrace decorations are part of every decoration or overall home design. Interiordesign.id – If by chance your house has enough space or space.",
+        "srcPhoto": "author-1.jpg",
+        "altPhoto": "Jenny's photo",
+        "author": "By Morgan Goldberg",
+        "date": "Friday, 1 April 2022"
+    },
+    {
+        "href": "article-detail.html",
+        "srcImage": "home-design.jpg",
+        "altImage": "Image of home design",
+        "category": "Design Inspiration",
+        "title": "Modern Minimalist Home Design: Aesthetics of Modern Home Interiors",
+        "text": "Home terrace decorations are part of every decoration or overall home design. Interiordesign.id – If by chance your house has enough space or space.",
+        "srcPhoto": "author-2.jpg",
+        "altPhoto": "Rizal's photo",
+        "author": "By Rizal Ahmad",
+        "date": "Wednesday, 17 March 2022"
+    },
+    {
+        "href": "article-detail.html",
+        "srcImage": "kitchen.jpg",
+        "altImage": "Image of home kitchen",
+        "category": "Color Guide",
+        "title": "20+ Best Kitchen Paint Colors That Make Kitchen Spaces Look More Fun",
+        "text": "Home terrace decorations are part of every decoration or overall home design. Interiordesign.id – If by chance your house has enough space or space.",
+        "srcPhoto": "author-1.jpg",
+        "altPhoto": "Filipus's photo",
+        "author": "By Filipus Pendi",
+        "date": "Saturday, 29 February 2022"
+    }
+]

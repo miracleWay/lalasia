@@ -1,0 +1,110 @@
+[
+    {
+        "href": "product-detail.html",
+        "src": "bookshelf.jpg",
+        "alt": "Bookshelf picture",
+        "category": "Living Room",
+        "title": "Wooden Bookshelf",
+        "description": "Combination of wood and wool",
+        "price": "$62.23",
+        "popular": true,
+        "isRelated": false,
+        "id": 1
+    },
+    {
+        "href": "product-detail.html",
+        "src": "chair.jpg",
+        "alt": "Chair picture",
+        "category": "Chair",
+        "title": "White Aesthetic Chair",
+        "description": "Combination of wood and wool",
+        "price": "$63.47",
+        "popular": true,
+        "isRelated": true,
+        "id": 2
+    },
+    {
+        "href": "product-detail.html",
+        "src": "lamp.jpg",
+        "alt": "Lamp picture",
+        "category": "Lamp",
+        "title": "Bardono Smart Lamp",
+        "description": "Easy to use with bluetooth connection",
+        "price": "$62.23",
+        "popular": true,
+        "isRelated": false,
+        "id": 3
+    },
+    {
+        "href": "product-detail.html",
+        "src": "sofa.jpg",
+        "alt": "Sofa picture",
+        "category": "Sofa",
+        "title": "Sofa Empuk Banget",
+        "description": "Using kapuk randu material",
+        "price": "$58.39",
+        "popular": true,
+        "isRelated": true,
+        "id": 4
+    },
+    {
+        "href": "product-detail.html",
+        "src": "bookshelf.jpg",
+        "alt": "Bookshelf picture",
+        "category": "Living Room",
+        "title": "Wooden Bookshelf",
+        "description": "Combination of wood and wool",
+        "price": "$62.23",
+        "popular": true,
+        "isRelated": false,
+        "id": 5
+    },
+    {
+        "href": "product-detail.html",
+        "src": "chair.jpg",
+        "alt": "Chair picture",
+        "category": "Chair",
+        "title": "White Aesthetic Chair",
+        "description": "Combination of wood and wool",
+        "price": "$63.47",
+        "popular": true,
+        "isRelated": false,
+        "id": 6
+    },
+    {
+        "href": "product-detail.html",
+        "src": "lamp.jpg",
+        "alt": "Lamp picture",
+        "category": "Lamp",
+        "title": "Bardono Smart Lamp",
+        "description": "Easy to use with bluetooth connection",
+        "price": "$62.23",
+        "popular": true,
+        "isRelated": true,
+        "id": 7
+    },
+    {
+        "href": "product-detail.html",
+        "src": "sofa.jpg",
+        "alt": "Sofa picture",
+        "category": "Sofa",
+        "title": "Sofa Empuk Banget",
+        "description": "Using kapuk randu material",
+        "price": "$58.39",
+        "popular": true,
+        "isRelated": false,
+        "id": 8
+    },
+    {
+        "href": "product-detail.html",
+        "src": "chair.jpg",
+        "alt": "Chair picture",
+        "category": "Chair",
+        "title": "White Aesthetic Chair",
+        "description": "Combination of wood and wool Combination of wood and wool Combination of wood and wool Combination of wood and wool Combination of wood and wool Combination of wood and wool Combination of wood and wool Combination of wood and wool Combination of wood and wool Combination of wood and wool Combination of wood and wool Combination of wood and wool",
+        "price": "$63.47",
+        "popular": true,
+        "isRelated": false,
+        "id": 9
+    }
+]

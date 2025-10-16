@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="./assets/fonts/EudoxusSans-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/EudoxusSans-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>Product - Lalasia</title>
+		<script type="module" crossorigin="" src="./js/product.min.js?v=1760601452250"></script>
+		<link rel="modulepreload" crossorigin="" href="./js/app.min.js">
+		<link rel="modulepreload" crossorigin="" href="./js/slider.min.js">
+		<link rel="stylesheet" crossorigin="" href="./css/app.min.css?v=1760601452250">
+		<link rel="stylesheet" crossorigin="" href="./css/slider.min.css?v=1760601452250">
+		<link rel="stylesheet" crossorigin="" href="./css/product.min.css?v=1760601452250">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<a href="home.html" class="header__logo logo">Lalasia</a>
+					<div class="header__menu menu">
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="product.html" class="menu__link menu__link--active">Product</a>
+								</li>
+								<li class="menu__item">
+									<a href="services.html" class="menu__link">Services</a>
+								</li>
+								<li class="menu__item">
+									<a href="article.html" class="menu__link">Article</a>
+								</li>
+								<li class="menu__item">
+									<a href="about.html" class="menu__link">About Us</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<div data-fls-dynamic=".menu__body, 768" class="header__actions actions-header">
+						<a href="#" class="actions-header__bag --icon-bag"></a>
+						<a href="#" class="actions-header__user --icon-user"></a>
+					</div>
+					<button type="button" data-fls-menu="" class="icon-menu">
+						<span></span>
+					</button>
+				</div>
+			</header>
+			<main class="page page--product">
+				<section class="page__hero hero">
+					<div class="hero__container">
+						<div class="hero__header">
+							<h1 class="hero__title title">Products</h1>
+							<div class="hero__text text">
+								<p>
+									We display products based on the latest products we have, if you want
+                        to see our old products please enter the name of the item
+								</p>
+							</div>
+						</div>
+					</div>
+					<div data-fls-slider="" class="product-slider swiper">
+						<div class="product-slider__wrapper swiper-wrapper">
+							<article class="product-slider__slide slide-product swiper-slide">
+								<div class="slide-product__container">
+									<div class="slide-product__content">
+										<div class="slide-product__label">Discount</div>
+										<h3 class="slide-product__title">Ramadhan Sale Offer</h3>
+										<div class="slide-product__text">
+											<p>Get 40% off for the first transaction on Lalasia</p>
+										</div>
+									</div>
+								</div>
+							</article>
+							<article class="product-slider__slide slide-product swiper-slide">
+								<div class="slide-product__container">
+									<div class="slide-product__content">
+										<div class="slide-product__label">Discount</div>
+										<h3 class="slide-product__title">Ramadhan Sale Offer</h3>
+										<div class="slide-product__text">
+											<p>Get 40% off for the first transaction on Lalasia</p>
+										</div>
+									</div>
+								</div>
+							</article>
+							<article class="product-slider__slide slide-product swiper-slide">
+								<div class="slide-product__container">
+									<div class="slide-product__content">
+										<div class="slide-product__label">Discount</div>
+										<h3 class="slide-product__title">Ramadhan Sale Offer</h3>
+										<div class="slide-product__text">
+											<p>Get 40% off for the first transaction on Lalasia</p>
+										</div>
+									</div>
+								</div>
+							</article>
+							<article class="product-slider__slide slide-product swiper-slide">
+								<div class="slide-product__container">
+									<div class="slide-product__content">
+										<div class="slide-product__label">Discount</div>
+										<h3 class="slide-product__title">Ramadhan Sale Offer</h3>
+										<div class="slide-product__text">
+											<p>Get 40% off for the first transaction on Lalasia</p>
+										</div>
+									</div>
+								</div>
+							</article>
+						</div>
+						<div class="swiper-pagination product-slider__pagination"></div>
+						<button type="button" class="product-slider__swiper-btn product-slider__swiper-btn--prev --icon-arrow-left"></button>
+						<button type="button" class="product-slider__swiper-btn product-slider__swiper-btn--next --icon-arrow-left"></button>
+					</div>
+				</section>
+				<section class="page__search search">
+					<div class="search__container">
+						<form method="post" enctype="multipart/form-data" action="#" class="search__form search-form">
+							<div class="search-form__search --icon-search">
+								<input type="search" class="search-form__input" name="search" placeholder="Search property" required>
+								<button data-fls-button="" class="search-form__button button" type="button">Search</button>
+							</div>
+						</form>
+						<button class="search__filter filter-button --icon-filter" type="button">Filter</button>
+					</div>
+				</section>
+				<section class="page__products products">
+					<div class="products__container">
+						<div class="products__header">
+							<h2 class="products__title title title--second">
+								Total Product
+								<span class="products__number"></span>
+							</h2>
+							<div class="products__sort">
+								<button class="products__btn-srt button button--secondary --icon-sort" type="button">Sort
+                        By</button>
+								<ul class="products__prices">
+									<li class="products__cheap">From cheap</li>
+									<li class="products__dear">From dear</li>
+								</ul>
+							</div>
+						</div>
+						<div class="products__items">
+							<!--
+<include src="@components/custom/product/product.html" locals='{
+"imageHref": "product-detail.html",
+"image": "@img/product/products/chair.jpg",
+"alt": "White Aesthetic Chair",
+"category": "Chair",
+"titleHref": "product-detail.html",
+"title": "White Aesthetic Chair",
+"description": "Combination of wood and wool",
+"price": "$63.47"
+}'></include>
+<include src="@components/custom/product/product.html" locals='{
+"imageHref": "product-detail.html",
+"image": "@img/product/products/cupboard.jpg",
+"alt": "Wooden Cupboard 3 Row",
+"category": "Cupboard",
+"titleHref": "product-detail.html",
+"title": "Wooden Cupboard 3 Row",
+"description": "Combination of wood and wool",
+"price": "$79.88"
+}'></include>
+<include src="@components/custom/product/product.html" locals='{
+"imageHref": "product-detail.html",
+"image": "@img/product/products/lounge.jpg",
+"alt": "Minimalist Lounge Chair",
+"category": "Chair",
+"titleHref": "product-detail.html",
+"title": "Minimalist Lounge Chair",
+"description": "Combination of wood and wool",
+"price": "$14.74"
+}'></include>
+<include src="@components/custom/product/product.html" locals='{
+"imageHref": "product-detail.html",
+"image": "@img/product/products/desk.jpg",
+"alt": "Working Desk Setup",
+"category": "Table",
+"titleHref": "product-detail.html",
+"title": "Working Desk Setup",
+"description": "Combination of wood and wool",
+"price": "$47.90"
+}'></include>
+<include src="@components/custom/product/product.html" locals='{
+"imageHref": "product-detail.html",
+"image": "@img/product/products/white-cuppboard.jpg",
+"alt": "Minimalist White Cuppboard",
+"category": "Cupboard",
+"titleHref": "product-detail.html",
+"title": "Minimalist White Cuppboard",
+"description": "Combination of wood and wool",
+"price": "$40.73"
+}'></include>
+<include src="@components/custom/product/product.html" locals='{
+"imageHref": "product-detail.html",
+"image": "@img/product/products/dining-table.jpg",
+"alt": "Wooden Dining Table",
+"category": "Table",
+"titleHref": "product-detail.html",
+"title": "Wooden Dining Table",
+"description": "Combination of wood and wool",
+"price": "$16.50"
+}'></include>
+<include src="@components/custom/product/product.html" locals='{
+"imageHref": "product-detail.html",
+"image": "@img/product/products/white-vase.jpg",
+"alt": "White Minimalist Vase",
+"category": "Decoration",
+"titleHref": "product-detail.html",
+"title": "White Minimalist Vase",
+"description": "Combination of wood and wool",
+"price": "$58.39"
+}'></include>
+<include src="@components/custom/product/product.html" locals='{
+"imageHref": "product-detail.html",
+"image": "@img/product/products/plant.jpg",
+"alt": "Plant With Clay Stand",
+"category": "Decoration",
+"titleHref": "product-detail.html",
+"title": "Plant With Clay Stand",
+"description": "Combination of wood and wool",
+"price": "$61.49"
+}'></include>
+<include src="@components/custom/product/product.html" locals='{
+"imageHref": "product-detail.html",
+"image": "@img/product/products/mirror.jpg",
+"alt": "Oval Gold Mirror",
+"category": "Decoration",
+"titleHref": "product-detail.html",
+"title": "Oval Gold Mirror",
+"description": "Combination of wood and wool",
+"price": "$32.43"
+}'></include>
+-->
+						</div>
+						<div class="products__pages page-product">
+							<div class="page-product__container">
+								<button class="page-product__prev-page --icon-arrow-left" type="button"></button>
+								<div class="page-product__pages">
+									<button class="page-product__page page-product__page--active" type="button">1</button>
+									<button class="page-product__page" type="button">2</button>
+									<button class="page-product__page" type="button">3</button>
+									<span>...</span>
+									<button class="page-product__page" type="button">10</button>
+								</div>
+								<button class="page-product__next-page --icon-arrow-left" type="button"></button>
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<div class="footer__content content-footer">
+						<a href="home.html" class="content-footer__logo logo">Lalasia</a>
+						<div class="content-footer__text">
+							<p>Lalasia is digital agency that help you make better experience iaculis cras in.</p>
+						</div>
+					</div>
+					<nav class="footer__nav nav-footer">
+						<div class="nav-footer__block">
+							<h5 class="nav-footer__title-list">Product</h5>
+							<ul class="nav-footer__list">
+								<li class="nav-footer__item">
+									<a href="#" class="nav-footer__link">New Arrivals</a>
+								</li>
+								<li class="nav-footer__item">
+									<a href="#" class="nav-footer__link">Best Selling</a>
+								</li>
+								<li class="nav-footer__item">
+									<a href="#" class="nav-footer__link">Home Decor</a>
+								</li>
+								<li class="nav-footer__item">
+									<a href="#" class="nav-footer__link">Kitchen Set</a>
+								</li>
+							</ul>
+						</div>
+						<div class="nav-footer__block">
+							<h5 class="nav-footer__title-list">Services</h5>
+							<ul class="nav-footer__list">
+								<li class="nav-footer__item">
+									<a href="#" class="nav-footer__link">Catalog</a>
+								</li>
+								<li class="nav-footer__item">
+									<a href="#" class="nav-footer__link">Blog</a>
+								</li>
+								<li class="nav-footer__item">
+									<a href="#" class="nav-footer__link">FaQ</a>
+								</li>
+								<li class="nav-footer__item">
+									<a href="#" class="nav-footer__link">Pricing</a>
+								</li>
+							</ul>
+						</div>
+						<div class="nav-footer__block">
+							<h5 class="nav-footer__title-list">Follow Us</h5>
+							<ul class="nav-footer__list">
+								<li class="nav-footer__item">
+									<a href="#" class="nav-footer__link">Facebook</a>
+								</li>
+								<li class="nav-footer__item">
+									<a href="#" class="nav-footer__link">Instagram</a>
+								</li>
+								<li class="nav-footer__item">
+									<a href="#" class="nav-footer__link">Twitter</a>
+								</li>
+							</ul>
+						</div>
+					</nav>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
